@@ -37,7 +37,7 @@ A modern Full-Stack Employee Management System built with a **React** (Vite + Bo
 
 ### Tools
 - VS Code
-- IntelliJ IDEA / Eclipse
+- Eclipse
 - MySQL Workbench
 - Postman
 - Git & GitHub
